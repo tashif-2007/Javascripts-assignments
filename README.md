@@ -57,3 +57,6 @@ Total score: 32/32
 
 Task 11 is not completed yet as webdisk server is not working.
 I had completed task 1-11 on 14.11.26 with 32/32
+
+**#Javascripts 5**
+I have completed all the questions and exercises for JavaScript Assignments 5. All assignment files have been uploaded to my GitHub repository.
